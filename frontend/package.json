@@ -68,7 +68,7 @@
         "lodash": "^4.17.21",
         "lottie-react": "^2.4.1",
         "lucide-react": "^0.548.0",
-        "mermaid": "^11.12.1",
+        "mermaid": "^11.15.0",
         "monaco-editor": "^0.52.2",
         "motion": "^12.23.24",
         "nanoid": "^5.1.6",
